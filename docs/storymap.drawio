@@ -1,0 +1,100 @@
+<mxfile host="65bd71144e">
+    <diagram id="dG_3aLTuOLHl3nrvN3Fz" name="ページ-1">
+        <mxGraphModel dx="1873" dy="944" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;「楽曲をもとにTab譜を作成してくれるアプリ」&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="50" width="180" x="20" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="楽曲を探す" vertex="1">
+                    <mxGeometry height="60" width="120" x="40" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="楽曲を入れる" vertex="1">
+                    <mxGeometry height="60" width="120" x="170" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="楽曲をもとにTab譜に変換する" vertex="1">
+                    <mxGeometry height="60" width="120" x="300" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Tab譜を見ながらギターを弾く" vertex="1">
+                    <mxGeometry height="60" width="120" x="830" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Tab譜を確認する" vertex="1">
+                    <mxGeometry height="60" width="120" x="430" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="さがす" vertex="1">
+                    <mxGeometry height="60" width="120" x="40" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="入力する" vertex="1">
+                    <mxGeometry height="60" width="120" x="170" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="確認、修正" vertex="1">
+                    <mxGeometry height="60" width="120" x="430" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="弾く" vertex="1">
+                    <mxGeometry height="60" width="120" x="830" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-12" edge="1" parent="1" style="endArrow=none;html=1;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="40" y="220" as="sourcePoint"/>
+                        <mxPoint x="960" y="220" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-13" edge="1" parent="1" style="endArrow=none;html=1;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="40" y="224" as="sourcePoint"/>
+                        <mxPoint x="960" y="224" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="ファイルを入れる" vertex="1">
+                    <mxGeometry height="60" width="120" x="170" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Youtubeのリンクを貼る" vertex="1">
+                    <mxGeometry height="60" width="120" x="170" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="写真として保存する" vertex="1">
+                    <mxGeometry height="60" width="120" x="560" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Tab譜を表示する" vertex="1">
+                    <mxGeometry height="60" width="120" x="690" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="確認し、修正する" vertex="1">
+                    <mxGeometry height="60" width="120" x="430" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="保存する" vertex="1">
+                    <mxGeometry height="60" width="120" x="560" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-22" edge="1" parent="1" style="endArrow=none;html=1;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="40" y="310" as="sourcePoint"/>
+                        <mxPoint x="960" y="310" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="再生する" vertex="1">
+                    <mxGeometry height="60" width="120" x="830" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="履歴に保存する" vertex="1">
+                    <mxGeometry height="60" width="120" x="690" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Youtubeで探す" vertex="1">
+                    <mxGeometry height="60" width="120" x="40" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="ファイルから探す" vertex="1">
+                    <mxGeometry height="60" width="120" x="40" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-27" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="ウォーキングスケルトン&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="-100" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Youtubeと同時再生する" vertex="1">
+                    <mxGeometry height="60" width="120" x="830" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-31" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="タスクリスト" vertex="1">
+                    <mxGeometry height="60" width="120" x="-100" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="30rW_Ro1mu84mGMSDL7l-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="AIを使用して変換" vertex="1">
+                    <mxGeometry height="60" width="120" x="300" y="240" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
