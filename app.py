@@ -4,6 +4,7 @@ from pathlib import Path  # ファイルやフォルダの場所を扱う道具
 import uuid               # 重ならない受付番号を作る道具
 
 from fastapi import FastAPI, HTTPException, UploadFile  # サーバーを作る道具
+from fastapi.staticfiles import StaticFiles             # 画面のファイルを届ける道具
 
 # ---- 2. 設定 ----
 HERE = Path(__file__).parent         # この app.py が置いてあるフォルダ
@@ -42,3 +43,8 @@ async def upload(file: UploadFile):
 
     # 画面に受付番号を返す(次の工程で「どの曲を変換するか」の目印になる)
     return {"file_id": file_id}
+
+
+# ---- 4. 画面の配信 ----
+# http://localhost:8000 を開いたら、static/ の中の index.html などを届ける
+app.mount("/", StaticFiles(directory=HERE / "static", html=True))
