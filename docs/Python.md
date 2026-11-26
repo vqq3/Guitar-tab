@@ -166,3 +166,38 @@ file_id = uuid.uuid4().hex   # → "3f2a9c41b0e84d0f9a1c7e2b5d6f81e1"
 - ブラウザで http://localhost:8000/docs を開くと、API を試せる画面が出る
 
 - 止めるときは `Ctrl + C`
+
+
+## 画面の配信(app.py に追加した部分・工程3)
+
+### やったこと
+
+ブラウザで http://localhost:8000 を開いたときに、`static/` の画面(index.html など)を届けるようにした。
+
+```python
+from fastapi.staticfiles import StaticFiles   # 画面のファイルを届ける道具
+
+# (API の下に書く)
+app.mount("/", StaticFiles(directory=HERE / "static", html=True))
+```
+
+### 出てきた書き方
+
+- `app.mount("/", …)`:「`/` から始まる住所は、この担当に任せる」という意味
+- `StaticFiles(directory=…)`:フォルダの中のファイルを、そのままブラウザに届ける担当
+  - `directory=HERE / "static"`:app.py の隣の static フォルダ
+  - `html=True`:住所が `/` だけのときは `index.html` を届ける
+- `名前=値` の書き方(キーワード引数):関数に「どの値が何なのか」を名前で伝える
+
+### API より後に書く理由
+
+`/` は**すべての住所**の始まりなので、先に書くと `/api/upload` まで画面の担当に取られてしまう。
+FastAPI は上から順に担当を探すので、API を先、画面を最後に書く。
+
+### 確認のコマンド
+
+```powershell
+.venv\Scripts\python -m uvicorn app:app --reload
+```
+
+- ブラウザで http://localhost:8000 を開くと、画面が出る
