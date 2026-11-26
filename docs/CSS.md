@@ -1,4 +1,4 @@
-# CSS の解説(static/style.css)
+# CSS(static/style.css)
 
 ### 部品の指定のしかた(セレクタ)
 

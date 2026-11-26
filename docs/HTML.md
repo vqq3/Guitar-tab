@@ -1,4 +1,4 @@
-# HTML の解説(static/index.html)
+# HTML(static/index.html)
 
 工程3で作った画面の部品の説明。
 
