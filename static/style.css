@@ -1,0 +1,86 @@
+/* 色に名前を付けてまとめる。使うときは var(--名前) */
+:root {
+  --bg: #eef1f4;        /* ページの背景 */
+  --surface: #fff;      /* 箱の背景 */
+  --ink: #18202b;       /* ふつうの文字 */
+  --muted: #5b6675;     /* うすい文字 */
+  --line: #a7b0bc;      /* 線 */
+  --accent: #8a5a12;    /* ブロンズ弦の色 */
+  --accent-ink: #fff;   /* ボタンの上の文字 */
+  --danger: #b3261e;    /* エラーの赤 */
+}
+
+/* ダークモードのときは、色を入れかえる */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12171e;
+    --surface: #1b222c;
+    --ink: #e8edf2;
+    --muted: #9aa5b2;
+    --line: #3a4553;
+    --accent: #d9a54a;
+    --accent-ink: #1a1206;
+    --danger: #ff8a80;
+    color-scheme: dark;
+  }
+}
+
+/* ページ全体 */
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Zen Kaku Gothic New", "Yu Gothic", "Meiryo", sans-serif;
+  line-height: 1.7;
+}
+
+/* 中身は最大720px で、真ん中に寄せる */
+main { max-width: 720px; margin: 0 auto; padding: 48px 16px; }
+
+/* 見出し:画面の幅に合わせて大きさが変わる */
+h1 { font-size: clamp(2rem, 6vw, 3rem); font-weight: 900; line-height: 1.25; margin: 0 0 16px; }
+
+/* 工程表示:横に並べる。今の工程は太字、終わった工程はブロンズ色 */
+.steps { display: flex; flex-wrap: wrap; gap: 4px 20px; padding-left: 1.2em; color: var(--muted); }
+.steps .now { color: var(--ink); font-weight: 700; }
+.steps .done { color: var(--accent); }
+
+/* ファイルを入れる枠:背景にTab譜の6本線を描く */
+.drop {
+  display: block;
+  padding: 32px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  background:
+    repeating-linear-gradient(transparent 0 15px, var(--line) 15px 16px) 0 16px / 100% 96px no-repeat,
+    var(--surface);
+}
+/* 文字の後ろだけ塗って、線が文字に重ならないようにする */
+.drop strong, .drop span { display: table; background: var(--surface); padding: 0 6px; }
+.drop strong { font-size: 1.25rem; }
+.drop span { color: var(--muted); }
+.drop input { margin-top: 12px; }
+/* ファイルを持ってきたとき・キーボードで選んでいるときは、枠を光らせる */
+.drop.over, .drop:focus-within { outline: 3px solid var(--accent); }
+
+/* 選んだ曲の確認欄 */
+#picked { margin-top: 24px; padding: 20px; background: var(--surface); border-radius: 6px; }
+#name { margin: 0 0 8px; font-weight: 700; word-break: break-all; }
+audio { width: 100%; }
+
+/* ボタン:両端が丸い、ブロンズ色のボタン */
+button {
+  font: inherit;
+  font-weight: 700;
+  margin-top: 12px;
+  padding: 10px 24px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  cursor: pointer;
+}
+button:disabled { opacity: 0.5; cursor: default; }
+
+/* エラーのときは赤い太字 */
+#message.error { color: var(--danger); font-weight: 700; }
